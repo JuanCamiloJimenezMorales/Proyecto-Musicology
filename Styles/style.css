@@ -1,13 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
-body{
+*{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 header{
     display: flex;
     width: auto;
-    height: 30px;
+    height: 65px;
     background-color: #303030;
     padding: 15px 40px;
     justify-content: space-between;
@@ -25,6 +26,11 @@ header{
 }
 .hero-content{
     max-width: 500px;
+    color: white;
+    font-family: "Oswald", sans-serif;
+}
+.p-content{
+    margin: 30px 0;
 }
 button{
     background-color: #ff6309;
@@ -33,4 +39,45 @@ button{
     display: inline-block;
     border: none;
     padding: 8px 40px;
+}
+.dance-tour{
+    background-color: #ff6309;
+    color: white;
+    padding: 60px 20px;
+}
+.h-tour{
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+.h-tour{
+    margin-bottom: 25px;
+}
+.p-tour{
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+.cards-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    background-color: #ff6309;
+}
+.tour-card{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+.card-info{
+    background-color: #303030;
+    color: white;
+    padding: 15px ;
+    text-align: center;
+}
+
+img .tour-card{
+    width: 100%;
+    display: block;
 }
